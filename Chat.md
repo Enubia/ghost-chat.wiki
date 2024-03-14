@@ -8,8 +8,6 @@ After successfully installing GhostChat, follow these instructions to use it:
 4. To resize the window, click and drag the borders to your desired size.
 5. GhostChat will remember the position and size of the window, spawning in the same location upon the next launch.
 
-## Loading External Sources
-
 ### Can I load external sources, such as Kick.com or other browser content?
 
 Yes, GhostChat allows you to load external browser sources. Follow these steps to do so:
