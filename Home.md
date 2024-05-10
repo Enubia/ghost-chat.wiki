@@ -15,3 +15,10 @@ If you encounter the "GhostChat Cannot Be Opened Because the Developer Cannot be
 4. Select Open.
 5. Click Open.
 6. The app should be saved as an exception in your security settings, allowing you to open it in the future.
+
+
+### "Ghost-Chat is damaged and can't be opened"
+
+Unfortunately, this occurs because Ghost-Chat isn't code-signed.
+
+An answer to this problem can be found here https://discussions.apple.com/thread/253714860?sortBy=best
