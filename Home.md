@@ -1,24 +1,29 @@
-### Installation / Usage
+## Ghost Chat
 
-To install GhostChat, follow these steps:
+Ghost Chat is a lightweight, transparent desktop chat overlay for streamers. It displays live chat from **Twitch**, **YouTube**, and **Kick** directly on your screen — no browser, no login, no API keys. Connect to one platform or all three at once and watch every message in a single unified stream.
 
-1. Download the latest release for your operating system (mac or windows) from the [release page](https://github.com/Enubia/ghost-chat/releases/latest).
-2. On Windows, the first time you launch GhostChat, the "Windows protected your PC" message may appear due to Windows Defender Smart Screen. Click on "More info" and then "Run anyway." You only need to do this once.
+Built with Go and [Wails v3](https://v3alpha.wails.io) for native performance. Runs on macOS and Windows.
 
-### "GhostChat Cannot Be Opened Because the Developer Cannot be Verified" Error on Mac
+> Rumble support is in development and will arrive in a future release.
 
-If you encounter the "GhostChat Cannot Be Opened Because the Developer Cannot be Verified" error on Mac, perform the following steps:
+### Quick start
 
-1. Open Finder.
-2. Locate GhostChat.
-3. Control+Click the app.
-4. Select Open.
-5. Click Open.
-6. The app should be saved as an exception in your security settings, allowing you to open it in the future.
+1. [Install Ghost Chat](Installation) for your operating system.
+2. Launch the app and enter a channel for any platform you want to follow.
+3. Click **Connect**, then **Open Chat**.
+4. Drag the title bar to move the window, drag the edges to resize.
+5. Optionally set a [vanish hotkey](Settings#general) to make the overlay click-through over your game or stream.
 
+### Pages
 
-### "Ghost-Chat is damaged and can't be opened"
+- **[Installation](Installation)** — download links and the macOS / Windows first-launch warnings.
+- **[Getting Started](Getting-Started)** — connecting platforms, moving the window, vanish mode, OBS.
+- **[Settings](Settings)** — the full reference for every option across all tabs.
+- **[Features](Features)** — emotes, badges, Super Chat, themes, events, and more.
+- **[FAQ](FAQ)** — fullscreen overlay behaviour and troubleshooting.
 
-Unfortunately, this occurs because Ghost-Chat isn't code-signed.
+### Links
 
-An answer to this problem can be found here https://discussions.apple.com/thread/253714860?sortBy=best
+- [Latest release](https://github.com/Enubia/ghost-chat/releases/latest)
+- [Report a bug or request a feature](https://github.com/Enubia/ghost-chat/issues)
+- [Discord server](https://discord.gg/UVMX32dDcy)

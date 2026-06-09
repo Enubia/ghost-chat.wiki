@@ -1,9 +1,62 @@
-### How do I access additional features in GhostChat?
+## Settings
 
-The menu bar provides a dropdown with various options, including:
+Open settings with the gear icon in the title bar. The settings panel expands the window to the side; toggle the gear again to close it. Settings are saved automatically.
 
-- Accessing settings
-- Navigating between chat and launch page
-- Interacting with the window
+If you are unsure about an option, leave the default and ask in the `#questions` channel on the [Discord server](https://discord.gg/UVMX32dDcy).
 
-The settings page offers a range of configurations. If you're unsure, it's recommended to leave the defaults and seek assistance in the #❓questions channel on our [Discord Server](https://discord.gg/UVMX32dDcy).
+The panel is organised into five tabs: **General**, **Twitch**, **YouTube**, **Kick**, and **Themes**.
+
+### General
+
+| Option | Description |
+|--------|-------------|
+| **Language** | Interface language. English and German are bundled; more are welcome via translation PRs. |
+| **Show Timestamps** | Prefix each message with the time it arrived. |
+| **Show Waiting Message** | Show a "Waiting for messages…" placeholder when a connected channel is quiet. |
+| **Vanish Hotkey** | Global hotkey that toggles [vanish mode](Getting-Started#vanish-mode-transparency--click-through). Requires one of Ctrl, Alt, or Shift plus another key (e.g. `Ctrl+Shift+V`). |
+
+### Twitch
+
+| Option | Description |
+|--------|-------------|
+| **Default Channel** | Channel pre-filled on the home screen. |
+| **Fade Messages** | Automatically fade out old messages. |
+| **Fade Timeout (seconds)** | How long a message stays before fading (1–300). |
+| **Show Bots** | Show or hide messages from known chat bots. |
+| **Hide Commands** | Hide messages that start with `!` (chat commands). |
+| **Hide Badges** | Hide subscriber, moderator, and other badges. |
+| **User Blacklist** | Comma-separated usernames to hide entirely. |
+| **Events** | Show inline notifications for channel events (no login required): **Subscriptions**, **Raids**, **Announcements**, and **Other Events**. |
+
+### YouTube
+
+| Option | Description |
+|--------|-------------|
+| **Channel / Video URL** | An `@handle`, channel ID, or full video URL. Use **Detect** to resolve the current live stream from a handle or channel. |
+| **Fade Messages** | Automatically fade out old messages. |
+| **Fade Timeout (seconds)** | How long a message stays before fading (1–300). |
+| **User Blacklist** | Comma-separated usernames to hide entirely. |
+
+### Kick
+
+| Option | Description |
+|--------|-------------|
+| **Default Channel** | Channel pre-filled on the home screen. |
+| **Fade Messages** | Automatically fade out old messages. |
+| **Fade Timeout (seconds)** | How long a message stays before fading (1–300). |
+| **User Blacklist** | Comma-separated usernames to hide entirely. |
+
+### Themes
+
+Pick the **Active Theme** from the dropdown. Three themes ship built in — **Default**, **Compact**, and **Bubble** — and are read-only. To customise a look, **Duplicate** a built-in theme and edit the copy.
+
+Each custom theme exposes:
+
+- **Typography** — font family, font size, and line height.
+- **Message** — background, padding, border radius, spacing between messages, text color, text weight, text shadow, and a **Top to Bottom** toggle to show newest messages at the top.
+- **Username** — font weight, and whether to show a colon after the name.
+- **Elements** — badge size, emote size, and optional avatars with adjustable avatar size.
+
+Use **Export** and **Import** to share themes as files.
+
+> Tip: export your theme and ask an AI chatbot to adjust it for you, then import it back.
