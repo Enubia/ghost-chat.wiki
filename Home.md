@@ -25,5 +25,6 @@ Built with Go and [Wails v3](https://v3alpha.wails.io) for native performance. R
 ### Links
 
 - [Latest release](https://github.com/Enubia/ghost-chat/releases/latest)
-- [Report a bug or request a feature](https://github.com/Enubia/ghost-chat/issues)
+- Report a bug: **Settings → [Report a bug](Settings#report-a-bug)** in the app
+- [Request a feature](https://github.com/Enubia/ghost-chat/issues/new/choose)
 - [Discord server](https://discord.gg/UVMX32dDcy)

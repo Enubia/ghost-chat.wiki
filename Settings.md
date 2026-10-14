@@ -4,7 +4,7 @@ Open settings with the gear icon in the title bar. The settings panel expands th
 
 If you are unsure about an option, leave the default and ask in the `#questions` channel on the [Discord server](https://discord.gg/UVMX32dDcy).
 
-The panel is organised into five tabs: **General**, **Twitch**, **YouTube**, **Kick**, and **Themes**.
+The panel is organised into six tabs: **General**, **Twitch**, **YouTube**, **Kick**, **Themes**, and **Report a bug**.
 
 ### General
 
@@ -60,3 +60,21 @@ Each custom theme exposes:
 Use **Export** and **Import** to share themes as files.
 
 > Tip: export your theme and ask an AI chatbot to adjust it for you, then import it back.
+
+### Report a bug
+
+Send a bug report straight from the app. No GitHub account is needed, and reports go to the maintainer privately.
+
+| Field | Description |
+|-------|-------------|
+| **Title** | Short summary of the problem (5–120 characters). |
+| **What happened** | What went wrong and what you expected instead. |
+| **Steps to reproduce** | Optional. How to make the bug happen again. |
+| **Discord username** | Optional. Only visible to the maintainer, so they can reach you for details. |
+| **Include diagnostics** | On by default. Attaches the app version, OS, connected platforms, and recent log lines (which may contain channel names, never tokens or passwords). Expand **Preview what will be sent** to see exactly what is included. |
+
+If the report service is unreachable, Ghost Chat opens a prefilled GitHub issue in your browser instead. It contains your title, description, steps, app version, and OS only (no logs or Discord username).
+
+The maintainer may publish a redacted summary of your report as a public GitHub issue labeled `in-app`; your diagnostics and Discord username stay private.
+
+<img src="https://raw.githubusercontent.com/Enubia/ghost-chat/main/images/report.png" alt="Report a bug tab" width="280">
