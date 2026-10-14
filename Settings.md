@@ -2,7 +2,7 @@
 
 Open settings with the gear icon in the title bar. The settings panel expands the window to the side; toggle the gear again to close it. Settings are saved automatically.
 
-If you are unsure about an option, leave the default and ask in the `#questions` channel on the [Discord server](https://discord.gg/UVMX32dDcy).
+If you are unsure about an option, leave the default.
 
 The panel is organised into six tabs: **General**, **Twitch**, **YouTube**, **Kick**, **Themes**, and **Report a bug**.
 

@@ -54,4 +54,4 @@ macOS:   ~/Library/Application Support/ghost-chat/config.json
 
 For bugs, use **Settings → Report a bug** in the app (see [Settings](Settings#report-a-bug)). No GitHub account is needed, reports go to the maintainer privately, and you can attach diagnostics after previewing them.
 
-Feature requests, and bug reports if you prefer GitHub, go on the [GitHub issues page](https://github.com/Enubia/ghost-chat/issues/new/choose). You can also ask in the [Discord server](https://discord.gg/UVMX32dDcy).
+Feature requests, and bug reports if you prefer GitHub, go on the [GitHub issues page](https://github.com/Enubia/ghost-chat/issues/new/choose).
